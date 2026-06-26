@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Harish
 
-<!--
-**harishharish7579/harishharish7579** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Java Full Stack Developer (Fresher)
 
-Here are some ideas to get you started:
+I am passionate about building web applications using Java and modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+- Core Java
+- Advanced Java
+- Spring Boot
+- REST APIs
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Git & GitHub
+
+## 📂 Projects
+
+- 🎓 Student Management System
+- 👨‍💼 Employee Management System
+- 📚 Library Management System
+
+## 🌱 Currently Learning
+
+- Spring Boot
+- React
+- Microservices
+- DSA
+
+## 📫 Contact
+
+📧 Email: harishharish7579@gmail.com
+
+⭐ Thanks for visiting my profile!
